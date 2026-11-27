@@ -1,0 +1,4 @@
+dash==4.5.1
+dash-extensions==2.0.6
+dash-svg==0.0.12
+pandas>=2.2

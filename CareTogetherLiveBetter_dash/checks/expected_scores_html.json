@@ -1,0 +1,733 @@
+[
+ {
+  "id": "R007",
+  "falls": 8,
+  "inf": 11,
+  "fallsLvl": "Moderate",
+  "infLvl": "High",
+  "fR": [
+   [
+    2,
+    "Slow gait (0.69 m/s)",
+    "Slow gait"
+   ],
+   [
+    2,
+    "Activity down 34%",
+    "Activity down 30%+"
+   ],
+   [
+    1,
+    "Age 89",
+    "Age 85+"
+   ],
+   [
+    1,
+    "Uses walking aid",
+    "Walking aid"
+   ],
+   [
+    1,
+    "Mild cognitive impairment",
+    "Cognitive impairment"
+   ],
+   [
+    1,
+    "8 medications",
+    "5+ medications"
+   ]
+  ],
+  "iR": [
+   [
+    2,
+    "Skin temp up 0.8 \u00b0C",
+    "Skin temp up"
+   ],
+   [
+    2,
+    "Low SpO\u2082 (93%)",
+    "Low or falling SpO\u2082"
+   ],
+   [
+    2,
+    "Fever, unwell or confusion recorded",
+    "Fever or confusion noted"
+   ],
+   [
+    2,
+    "Measured temperature 38.0 \u00b0C",
+    "Temperature 37.8 \u00b0C+"
+   ],
+   [
+    1,
+    "Activity down 34%",
+    "Activity down 30%+"
+   ],
+   [
+    1,
+    "Resting HR up 10 bpm",
+    "Resting HR up"
+   ],
+   [
+    1,
+    "Condition that raises infection risk",
+    "Infection-prone condition"
+   ]
+  ],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 1,
+  "stepDrop": 0.340219027352468,
+  "R": {
+   "steps": 1816,
+   "gait": 0.6866666666666666,
+   "rhr": 80.33333333333333,
+   "temp": 34.46666666666667,
+   "spo2": 93
+  },
+  "B": {
+   "steps": 2752.4285714285716,
+   "gait": 0.7114285714285714,
+   "rhr": 70.71428571428571,
+   "temp": 33.67142857142857,
+   "spo2": 94.71428571428571
+  },
+  "location_type": "Regional",
+  "sub_region": "Central West",
+  "council_pc": "Orange City Council \u00b7 2800",
+  "state": "NSW",
+  "mmm": "MM3"
+ },
+ {
+  "id": "R003",
+  "falls": 16,
+  "inf": 1,
+  "fallsLvl": "High",
+  "infLvl": "Low",
+  "fR": [
+   [
+    3,
+    "Very slow gait (0.58 m/s)",
+    "Slow gait"
+   ],
+   [
+    2,
+    "1 fall in last 12 months",
+    "Past falls"
+   ],
+   [
+    2,
+    "Moderate cognitive impairment",
+    "Cognitive impairment"
+   ],
+   [
+    2,
+    "Polypharmacy (11 medications)",
+    "5+ medications"
+   ],
+   [
+    2,
+    "Activity down 46%",
+    "Activity down 30%+"
+   ],
+   [
+    2,
+    "Fall or near miss in last 7 days",
+    "Recent fall or near miss"
+   ],
+   [
+    1,
+    "Age 91",
+    "Age 85+"
+   ],
+   [
+    1,
+    "Uses walking aid",
+    "Walking aid"
+   ],
+   [
+    1,
+    "Gait slowed by 0.19 m/s",
+    "Gait slowing"
+   ]
+  ],
+  "iR": [
+   [
+    1,
+    "Activity down 46%",
+    "Activity down 30%+"
+   ]
+  ],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 1,
+  "stepDrop": 0.4614937621554954,
+  "R": {
+   "steps": 2162.3333333333335,
+   "gait": 0.5766666666666667,
+   "rhr": 73,
+   "temp": 33.800000000000004,
+   "spo2": 98
+  },
+  "B": {
+   "steps": 4015.4285714285716,
+   "gait": 0.767142857142857,
+   "rhr": 72.42857142857143,
+   "temp": 33.67142857142857,
+   "spo2": 97.85714285714286
+  },
+  "location_type": "Metro",
+  "sub_region": "Sydney Inner West",
+  "council_pc": "Inner West Council \u00b7 2041",
+  "state": "NSW",
+  "mmm": "MM1"
+ },
+ {
+  "id": "R008",
+  "falls": 11,
+  "inf": 1,
+  "fallsLvl": "High",
+  "infLvl": "Low",
+  "fR": [
+   [
+    3,
+    "3 falls in last 12 months",
+    "Past falls"
+   ],
+   [
+    2,
+    "Polypharmacy (10 medications)",
+    "5+ medications"
+   ],
+   [
+    2,
+    "Slow gait (0.61 m/s)",
+    "Slow gait"
+   ],
+   [
+    2,
+    "Activity down 32%",
+    "Activity down 30%+"
+   ],
+   [
+    1,
+    "Uses walking aid",
+    "Walking aid"
+   ],
+   [
+    1,
+    "Reduced mobility recorded",
+    "Reduced mobility noted"
+   ]
+  ],
+  "iR": [
+   [
+    1,
+    "Activity down 32%",
+    "Activity down 30%+"
+   ]
+  ],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 1,
+  "stepDrop": 0.3224192265482627,
+  "R": {
+   "steps": 3204.6666666666665,
+   "gait": 0.6133333333333333,
+   "rhr": 69.33333333333333,
+   "temp": 33.73333333333333,
+   "spo2": 97.33333333333333
+  },
+  "B": {
+   "steps": 4729.571428571428,
+   "gait": 0.67,
+   "rhr": 69.85714285714286,
+   "temp": 33.65714285714285,
+   "spo2": 96.85714285714286
+  },
+  "location_type": "Regional",
+  "sub_region": "Central West",
+  "council_pc": "Bathurst Regional Council \u00b7 2795",
+  "state": "NSW",
+  "mmm": "MM3"
+ },
+ {
+  "id": "R009",
+  "falls": 12,
+  "inf": 0,
+  "fallsLvl": "High",
+  "infLvl": "Low",
+  "fR": [
+   [
+    3,
+    "2 falls in last 12 months",
+    "Past falls"
+   ],
+   [
+    3,
+    "Very slow gait (0.53 m/s)",
+    "Slow gait"
+   ],
+   [
+    2,
+    "Moderate cognitive impairment",
+    "Cognitive impairment"
+   ],
+   [
+    2,
+    "Polypharmacy (9 medications)",
+    "5+ medications"
+   ],
+   [
+    1,
+    "Age 93",
+    "Age 85+"
+   ],
+   [
+    1,
+    "Uses walking aid",
+    "Walking aid"
+   ]
+  ],
+  "iR": [],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": 0.11614387285654537,
+  "R": {
+   "steps": 2012.6666666666667,
+   "gait": 0.5299999999999999,
+   "rhr": 62.666666666666664,
+   "temp": 33.96666666666667,
+   "spo2": 96.33333333333333
+  },
+  "B": {
+   "steps": 2277.1428571428573,
+   "gait": 0.5385714285714286,
+   "rhr": 61.857142857142854,
+   "temp": 33.75714285714286,
+   "spo2": 97
+  },
+  "location_type": "Remote",
+  "sub_region": "Far West and Orana",
+  "council_pc": "Bourke Shire Council \u00b7 2840",
+  "state": "NSW",
+  "mmm": "MM7"
+ },
+ {
+  "id": "R011",
+  "falls": 8,
+  "inf": 0,
+  "fallsLvl": "Moderate",
+  "infLvl": "Low",
+  "fR": [
+   [
+    3,
+    "Very slow gait (0.59 m/s)",
+    "Slow gait"
+   ],
+   [
+    2,
+    "1 fall in last 12 months",
+    "Past falls"
+   ],
+   [
+    1,
+    "Age 85",
+    "Age 85+"
+   ],
+   [
+    1,
+    "Mild cognitive impairment",
+    "Cognitive impairment"
+   ],
+   [
+    1,
+    "6 medications",
+    "5+ medications"
+   ]
+  ],
+  "iR": [],
+  "completeness": 0.8571428571428571,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": 0.04595797917356581,
+  "R": {
+   "steps": 1234.6666666666667,
+   "gait": 0.5866666666666666,
+   "rhr": 69.33333333333333,
+   "temp": 33.833333333333336,
+   "spo2": 97.66666666666667
+  },
+  "B": {
+   "steps": 1294.142857142857,
+   "gait": 0.6042857142857143,
+   "rhr": 69.71428571428571,
+   "temp": 33.84285714285714,
+   "spo2": 98.14285714285714
+  },
+  "location_type": "Remote",
+  "sub_region": "Far West and Orana",
+  "council_pc": "Central Darling Shire \u00b7 2836",
+  "state": "NSW",
+  "mmm": "MM7"
+ },
+ {
+  "id": "R001",
+  "falls": 7,
+  "inf": 0,
+  "fallsLvl": "Moderate",
+  "infLvl": "Low",
+  "fR": [
+   [
+    3,
+    "2 falls in last 12 months",
+    "Past falls"
+   ],
+   [
+    2,
+    "Polypharmacy (9 medications)",
+    "5+ medications"
+   ],
+   [
+    1,
+    "Uses walking aid",
+    "Walking aid"
+   ],
+   [
+    1,
+    "Mild cognitive impairment",
+    "Cognitive impairment"
+   ]
+  ],
+  "iR": [],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": -0.023671591919980806,
+  "R": {
+   "steps": 2246.6666666666665,
+   "gait": 0.9033333333333333,
+   "rhr": 68.33333333333333,
+   "temp": 34.06666666666666,
+   "spo2": 95
+  },
+  "B": {
+   "steps": 2194.714285714286,
+   "gait": 0.8785714285714287,
+   "rhr": 68.14285714285714,
+   "temp": 34.01428571428572,
+   "spo2": 95
+  },
+  "location_type": "Metro",
+  "sub_region": "Western Sydney",
+  "council_pc": "City of Parramatta \u00b7 2150",
+  "state": "NSW",
+  "mmm": "MM1"
+ },
+ {
+  "id": "R013",
+  "falls": 6,
+  "inf": 0,
+  "fallsLvl": "Moderate",
+  "infLvl": "Low",
+  "fR": [
+   [
+    2,
+    "1 fall in last 12 months",
+    "Past falls"
+   ],
+   [
+    2,
+    "Slow gait (0.72 m/s)",
+    "Slow gait"
+   ],
+   [
+    1,
+    "Uses walking aid",
+    "Walking aid"
+   ],
+   [
+    1,
+    "6 medications",
+    "5+ medications"
+   ]
+  ],
+  "iR": [],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": 0.0008984725965858198,
+  "R": {
+   "steps": 2594.6666666666665,
+   "gait": 0.7200000000000001,
+   "rhr": 66,
+   "temp": 33.86666666666667,
+   "spo2": 96.33333333333333
+  },
+  "B": {
+   "steps": 2597,
+   "gait": 0.72,
+   "rhr": 65.5,
+   "temp": 33.849999999999994,
+   "spo2": 96
+  },
+  "location_type": "Regional",
+  "sub_region": "Central West",
+  "council_pc": "Bathurst Regional Council \u00b7 2795",
+  "state": "NSW",
+  "mmm": "MM3"
+ },
+ {
+  "id": "R005",
+  "falls": 5,
+  "inf": 0,
+  "fallsLvl": "Moderate",
+  "infLvl": "Low",
+  "fR": [
+   [
+    2,
+    "1 fall in last 12 months",
+    "Past falls"
+   ],
+   [
+    1,
+    "Age 86",
+    "Age 85+"
+   ],
+   [
+    1,
+    "Mild cognitive impairment",
+    "Cognitive impairment"
+   ],
+   [
+    1,
+    "7 medications",
+    "5+ medications"
+   ]
+  ],
+  "iR": [],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": -0.0361066090401585,
+  "R": {
+   "steps": 3835.6666666666665,
+   "gait": 0.89,
+   "rhr": 75.66666666666667,
+   "temp": 33.96666666666666,
+   "spo2": 95
+  },
+  "B": {
+   "steps": 3702,
+   "gait": 0.8928571428571429,
+   "rhr": 69.71428571428571,
+   "temp": 33.94285714285714,
+   "spo2": 97
+  },
+  "location_type": "Regional",
+  "sub_region": "Central West",
+  "council_pc": "Orange City Council \u00b7 2800",
+  "state": "NSW",
+  "mmm": "MM3"
+ },
+ {
+  "id": "R004",
+  "falls": 4,
+  "inf": 1,
+  "fallsLvl": "Low",
+  "infLvl": "Low",
+  "fR": [
+   [
+    2,
+    "Slow gait (0.68 m/s)",
+    "Slow gait"
+   ],
+   [
+    1,
+    "Uses walking aid",
+    "Walking aid"
+   ],
+   [
+    1,
+    "6 medications",
+    "5+ medications"
+   ]
+  ],
+  "iR": [
+   [
+    1,
+    "Condition that raises infection risk",
+    "Infection-prone condition"
+   ]
+  ],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": 0.08956943700602105,
+  "R": {
+   "steps": 2671.3333333333335,
+   "gait": 0.6766666666666667,
+   "rhr": 63.333333333333336,
+   "temp": 34.33333333333333,
+   "spo2": 96.33333333333333
+  },
+  "B": {
+   "steps": 2934.1428571428573,
+   "gait": 0.687142857142857,
+   "rhr": 63.857142857142854,
+   "temp": 34.128571428571426,
+   "spo2": 95.85714285714286
+  },
+  "location_type": "Metro",
+  "sub_region": "Northern Sydney",
+  "council_pc": "City of Ryde \u00b7 2112",
+  "state": "NSW",
+  "mmm": "MM1"
+ },
+ {
+  "id": "R010",
+  "falls": 3,
+  "inf": 0,
+  "fallsLvl": "Low",
+  "infLvl": "Low",
+  "fR": [
+   [
+    2,
+    "Slow gait (0.71 m/s)",
+    "Slow gait"
+   ],
+   [
+    1,
+    "5 medications",
+    "5+ medications"
+   ]
+  ],
+  "iR": [],
+  "completeness": 0.5714285714285714,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": -0.013922707123681155,
+  "R": {
+   "steps": 3248,
+   "gait": 0.715,
+   "rhr": 62.5,
+   "temp": 33.8,
+   "spo2": 96.5
+  },
+  "B": {
+   "steps": 3203.4,
+   "gait": 0.724,
+   "rhr": 62,
+   "temp": 33.96,
+   "spo2": 96.6
+  },
+  "location_type": "Remote",
+  "sub_region": "Far West and Orana",
+  "council_pc": "Central Darling Shire \u00b7 2836",
+  "state": "NSW",
+  "mmm": "MM7"
+ },
+ {
+  "id": "R006",
+  "falls": 2,
+  "inf": 0,
+  "fallsLvl": "Low",
+  "infLvl": "Low",
+  "fR": [
+   [
+    2,
+    "Slow gait (0.79 m/s)",
+    "Slow gait"
+   ]
+  ],
+  "iR": [],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": 0.08872510807171707,
+  "R": {
+   "steps": 3674,
+   "gait": 0.7933333333333333,
+   "rhr": 69,
+   "temp": 33.86666666666667,
+   "spo2": 95.66666666666667
+  },
+  "B": {
+   "steps": 4031.714285714286,
+   "gait": 0.8042857142857144,
+   "rhr": 69.14285714285714,
+   "temp": 33.82857142857143,
+   "spo2": 95.42857142857143
+  },
+  "location_type": "Regional",
+  "sub_region": "Central West",
+  "council_pc": "Bathurst Regional Council \u00b7 2795",
+  "state": "NSW",
+  "mmm": "MM3"
+ },
+ {
+  "id": "R002",
+  "falls": 0,
+  "inf": 0,
+  "fallsLvl": "Low",
+  "infLvl": "Low",
+  "fR": [],
+  "iR": [],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": -0.024627124523066257,
+  "R": {
+   "steps": 4501.333333333333,
+   "gait": 1.01,
+   "rhr": 66,
+   "temp": 33.833333333333336,
+   "spo2": 95.66666666666667
+  },
+  "B": {
+   "steps": 4393.142857142857,
+   "gait": 0.9842857142857142,
+   "rhr": 64.57142857142857,
+   "temp": 33.699999999999996,
+   "spo2": 95.71428571428571
+  },
+  "location_type": "Metro",
+  "sub_region": "Northern Sydney",
+  "council_pc": "City of Ryde \u00b7 2112",
+  "state": "NSW",
+  "mmm": "MM1"
+ },
+ {
+  "id": "R012",
+  "falls": 0,
+  "inf": 0,
+  "fallsLvl": "Low",
+  "infLvl": "Low",
+  "fR": [],
+  "iR": [],
+  "completeness": 1,
+  "lastReading": "2026-11-13",
+  "obs7": 0,
+  "stepDrop": -0.08476665359403901,
+  "R": {
+   "steps": 2766,
+   "gait": 0.92,
+   "rhr": 62.333333333333336,
+   "temp": 33.6,
+   "spo2": 95.33333333333333
+  },
+  "B": {
+   "steps": 2549.8571428571427,
+   "gait": 0.8971428571428571,
+   "rhr": 61.714285714285715,
+   "temp": 33.58571428571428,
+   "spo2": 95.42857142857143
+  },
+  "location_type": "Remote",
+  "sub_region": "Far West and Orana",
+  "council_pc": "Bourke Shire Council \u00b7 2840",
+  "state": "NSW",
+  "mmm": "MM7"
+ }
+]

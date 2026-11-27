@@ -1,0 +1,29 @@
+[
+ {
+  "id": "s1",
+  "resident_id": "R003",
+  "date": "2026-11-12",
+  "type": "Near miss",
+  "role": "AIN / Care worker",
+  "temp": "",
+  "note": "Found holding onto the doorframe, unsteady getting up from the chair. Did not fall."
+ },
+ {
+  "id": "s2",
+  "resident_id": "R007",
+  "date": "2026-11-13",
+  "type": "Confusion / behaviour change",
+  "role": "Registered Nurse",
+  "temp": "38.0",
+  "note": "More confused than usual this morning. Not drinking much. GP informed."
+ },
+ {
+  "id": "s3",
+  "resident_id": "R008",
+  "date": "2026-11-11",
+  "type": "Reduced mobility",
+  "role": "Physiotherapist",
+  "temp": "",
+  "note": "Shuffling gait, more freezing episodes. Review of walking frame booked."
+ }
+]

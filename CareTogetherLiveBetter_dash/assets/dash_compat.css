@@ -1,0 +1,10 @@
+/* Dash compatibility only. Not part of the design.
+   Dash 4 wraps dcc.Input in its own styled box. These rules remove that box so the
+   input inside takes its look from style.css, exactly as in the original HTML.
+   Rule: this file may only undo Dash's own styling. Design changes go nowhere (style.css is locked). */
+.dash-input-container.dash-input{display:block;height:auto;background:none;border:0;border-radius:0;overflow:visible;container-type:normal}
+.dash-input-container.dash-input:focus-within{border:0}
+.dash-input-container.dash-input:has(:focus-visible){outline:none}
+.dash-input-container.dash-input .dash-input-element{height:auto;width:100%;z-index:auto}
+.dash-input-container.dash-input input:focus{outline:none}
+.dash-input-container.dash-input input:focus-visible{outline:3px solid var(--teal-2);outline-offset:2px}
